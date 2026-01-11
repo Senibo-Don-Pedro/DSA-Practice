@@ -1,4 +1,4 @@
-package arrays;
+package neetcode.arrays;
 
 import java.util.*; // Import everything for convenience in practice
 
